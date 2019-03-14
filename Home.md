@@ -1,6 +1,6 @@
 The homepage for laptop to media PC.
 
-Introduction:
+[Introduction](https://github.com/hirsimaki-markus/laptop-to-media-pc/wiki/Introduction)
 
 Diary report:
 
