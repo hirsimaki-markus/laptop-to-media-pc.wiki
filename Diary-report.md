@@ -26,21 +26,31 @@ Decided on using relay instead of transistor to control the power button due to 
 Pushed updates into GitHub for this readme. Added pictures. (Markus, Veli-matti)
 **20.3.19**\
 ![](https://raw.githubusercontent.com/hirsimaki-markus/laptop-to-media-pc/master/pictures/control_simulation.png)
-Made the simulation for the voice control. (Niko) Started working on Arduino code, first version created (Atte, Niko). Polished 3D-model, designed (inkscape) and created first laser cut parts for the case. Created new version of the additional board and started drawing it in inkscape. New additions were transistor to control the relay and diode to limit power-off current from the relay coil. These were due to the 5v power from adrduino vcc being always on so the relay would not power off. Next step on the additional board is to design better system to connect spring powered testing pins to motherboard. Current approach of soldering them on to the additional board won't work since they will be too close to each other for soldering. We are considering on using some kind of holster to hold the pins on place and add wrapped wires instead of soldering. (Markus)\
+Made the simulation for the voice control. (Niko) Started working on Arduino code, first version created (Atte, Niko). Polished 3D-model, designed (inkscape) and created first laser cut parts for the case. Created new version of the additional board and started drawing it in inkscape. New additions were transistor to control the relay and diode to limit power-off current from the relay coil. These were due to the 5v power from adrduino vcc being always on so the relay would not power off.
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/board1.jpg)
+Next step on the additional board is to design better system to connect spring powered testing pins to motherboard. Current approach of soldering them on to the additional board won't work since they will be too close to each other for soldering. We are considering on using some kind of holster to hold the pins on place and add wrapped wires instead of soldering. (Markus)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/board2.jpg)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/board3.jpg)\
 We didn't have any major issues, our only problems were with the simulation (added a breakpoint without realising) and where to find the measurements for the components. Some of the documentation for those components wasn't nearly accurate enough for the project.
 **21.3.19**\
 Created files for laser cutter and cut holster for spring spikes so that they can be easily held onto the extra board (Markus)
 **27.3.19**\
 Simulated and created the first version of the voice control system. (Niko and Atte). A lot of problems with the sound sensor. The sensor or arduino worked too slow for the system to be able to print the analog values. Instead of analog port, we decided to use the digital port. With the digital port we had to manually finetune the component to be accurate enough. Eventually we managed to get the tuning right and the system worked. Created first physical prototype for case. (Veli-Matti) Made the files for milling the board. (Markus)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/sound_sensor.jpg)
+
 
 **28.3.19**\
 Milled two first versions of board. Both failed (Markus)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/board_making.jpg)
 
 **3.4.19**\
 Worked on the actual voice system. (Niko, Atte and Markus) Markus did the board, Niko and Atte worked on the arduino.
 Worked on the first version of the lasercutting files for the case (Veli-Matti)
 The first board worked with the sound system, but it was mirrored from actual one we need. The second board didn't work, we assume that either the diode or the transistor was broken, as the relay worked when tested.
 Started working on the switch. (Markus)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/board_ready.jpg)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/transistor.jpg)
+
 
 **9.4.19**\
 Created the lasercutting files (Veli-Matti)
@@ -49,3 +59,17 @@ Created the lasercutting files (Veli-Matti)
 Created the first version of piezo control files. (Niko)
 Finished and checked the lasercutting files (Veli-Matti)
 There wasn't any 3mm plywood to use, so we had to change the files to make it work with the 4mm plywood we could actually use in this project. This is because we had a lot of parts that have to fit together, and with the extra 1mm, the case wouldn't work as it was.
+Finally figured out why the new board wasn't working, no components were burned, just that the transistor was the wrong way around. Fixed that and now we have a working board.
+
+**15.4.19**\
+Created the prototypes for both stand and the case. 
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/stand_prototype.jpg)
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/case_prototype.jpg)
+
+**17.4.19**\
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/stand.jpg)\
+Created the stand.
+Made and tested the control system. 
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/control_system.jpg)
+**23.4.19**\
+Worked on the final product. Had some big problems as the lasercutter wasn't working. Couple of the parts for the case weren't good enough and we needed to remake them. Markus and Veli-Matti decided to make the pieces supporting the motherboard with the tools from architecural department. Cleaned up the wiki and added some more pictures. (Niko)
