@@ -73,3 +73,6 @@ Made and tested the control system.
 ![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/control_system.jpg)
 **23.4.19**\
 Worked on the final product. Had some big problems as the lasercutter wasn't working. Couple of the parts for the case weren't good enough and we needed to remake them. Markus and Veli-Matti decided to make the pieces supporting the motherboard with the tools from architecural department. Cleaned up the wiki and added some more pictures. (Niko)
+Later we lasercut the last parts again and fitted the parts.
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/final_product.jpg)
+When we were testing the voice control system to turn the computer on, it worked once, and then nothing worked at all for a while. We took all of the extra parts connected to the motherboard and tried it without them. Luckily the motherboard wasn't broken and we could continue with the project. Next step was to test with all of the components individually. As the computer worked with all of them later, we came to two possible conclusions, first, one or some of the components were poorly connected, or the computer overheated (unlikely).
