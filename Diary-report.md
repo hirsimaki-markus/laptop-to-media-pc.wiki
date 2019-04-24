@@ -5,7 +5,8 @@
 Decided on project idea. Formed group. Started disassembly of the latop (Markus, Atte)
 **01.03.2019**
 
-Created first sketches of the project, decided how to actually fullfil the course requirements (Markus, Niko)
+Created first sketches of the project, decided how to actually fullfil the course requirements (Markus, Niko)\
+![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/scetch.png)
 
 **11.03.2019**
 
