@@ -75,7 +75,7 @@ Created the prototypes for both stand and the case.
 
 **17.4.19**\
 ![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/stand.jpg)\
-Created the stand.
+Created the stand. Some minor problems with the stand as some of the parts didn't quite fit. We had to sandpaper the parts quite a bit to make them fit smoothly. 
 Made and tested the control system. 
 ![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/control_system.jpg)
 **23.4.19**\
