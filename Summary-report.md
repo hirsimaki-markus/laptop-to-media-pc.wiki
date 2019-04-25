@@ -26,8 +26,9 @@ What ideas you got for future work or study?
 
  Any feedback you want to leave to course responsibles as individual members and/or as a team.\
 **3.1 Aim of the product**\
-Our aim of the project was to create a small, good-looking PC with a sound control system from an old laptop. Our final concept was a case with a separate stand for ease of movement.
+Our aim of the project was to create a small, good-looking PC with a sound control system from an old laptop. Our final concept was a case with a separate stand for ease of movement.\
 We wanted to make a volume control system with the same principle as what we had in the turning the computer on and off. We decided not to do that as we had a lot to do even without it. We had to make several attempts at making only one board to control the PC, doing to others later would have been easier with the extra experience, but still would have taken a lot of time we didn’t have.\
+We decided to work to make the main system as good as possible, so to make a working system to control the PC turning on and off, and make a good looking case for the PC. Another important thing was to make the insides decently neat, to be able to possibly continue with this project later on and to add new things.\
 **3.2 Final product**\
 The final concept there was to have a system that counts sharp sounds (as long as there isn’t too long delay between them) and when the system has heard 3 sounds, in our case claps, it will give a pulse to the wires that will short-circuit the power button, turning the PC on. Obviously, the same will work to turn the PC off.
 We also added a pushbutton for emergencies, so that the PC can be turned on even if the Arduino isn’t working or if the environment is too loud for the sound system to be effective.
@@ -40,6 +41,9 @@ The board that turns on the PC\
 The piezo will just give a simple sound to notify the user that the PC will be turning on/off.
 But we have a function in the code to make it possible to play basically any song with the piezo. During the testing we used music from Mario and Star Wars, but decided that those songs took way too long to be practical in that situation.\
 We divided the working, but everyone worked on the planning and assembly.\
+The project also has the stand and the case for the PC.
+The user can use the case without the stand, but it is advised to use the stand with the case, as it looks better and the lan port is easier to access.\
+The stand is made of plywood and the case is made of MDF.
 
 Markus worked most of the time on the board, but he also figured out how the motherboard works so that we could make the project work.
 Niko and Atte worked on the Arduino and tested the components. They also simulated the prototypes on Tinkercad and worked on the board.
