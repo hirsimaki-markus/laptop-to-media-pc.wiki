@@ -1,4 +1,6 @@
 The homepage for laptop to media PC.
+https://docs.google.com/presentation/d/1FebNqNQ8D5FLZboVxGMxaudEKiY-WD591NuRkjMqzBA/edit?usp=sharing
+Presentation
 
 [Introduction](https://github.com/hirsimaki-markus/laptop-to-media-pc/wiki/Introduction)
 
