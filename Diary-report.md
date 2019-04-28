@@ -90,4 +90,6 @@ Next step was to figure out the way everything fits inside the case.
 While doing that, we tested everything. We thought that a short pulse would only put the motherboard to sleep, not completely shut it down. Thus we couldn't use the Arduino with the power from the motherboard. We got some batteries and started working with those. The first batteries were used, and didn't help much. For some reason, with less than 5V voltage, the system would just give the pulse over and over again without even checking the sound sensor. This obviously isn't optimal, so we tested what was wrong. Everything worked when we took power from another laptop or a power supply. Thus we figured out the reason was the lack of power.
 
 **25.4.19**\
-Finished the assembly. Put everything in place and figured out places for the components. 
+Finished the assembly. Put everything in place and figured out places for the components.\
+**26.4.19**\
+Remembered that we took the wifi-card away during the dismantling. Soldered that to its place and glued the bottom to the sides. (Markus and Niko) Made final tests and installed the OS. (Markus)
