@@ -9,3 +9,4 @@ Presentation
 [Summary report](https://github.com/hirsimaki-markus/laptop-to-media-pc/wiki/Summary-report)
 
 ![](https://github.com/hirsimaki-markus/laptop-to-media-pc/blob/master/pictures/final_product.jpg)
+![](https://raw.githubusercontent.com/hirsimaki-markus/laptop-to-media-pc/master/actual_final_product.jpg)
