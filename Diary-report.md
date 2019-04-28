@@ -92,4 +92,4 @@ While doing that, we tested everything. We thought that a short pulse would only
 **25.4.19**\
 Finished the assembly. Put everything in place and figured out places for the components.\
 **26.4.19**\
-Remembered that we took the wifi-card away during the dismantling. Soldered that to its place and glued the bottom to the sides. (Markus and Niko) Made final tests and installed the OS. (Markus)
+Remembered that we took the wifi-card away during the dismantling. Soldered that to its place (Markus) and glued the bottom to the sides. (Markus and Niko) Made final tests and installed the OS. (Markus)
